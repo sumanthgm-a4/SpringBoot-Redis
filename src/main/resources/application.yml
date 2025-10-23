@@ -1,0 +1,9 @@
+spring:
+    application:
+        name: redis-gradle-project
+
+    data:
+        redis:
+            host: localhost
+            port: 6379
+            password:  
